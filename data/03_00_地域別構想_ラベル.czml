@@ -1,0 +1,373 @@
+[
+  {
+    "id": "document",
+    "name": "八王子市 地域ラベル",
+    "version": "1.0"
+  },
+  {
+    "id": "region_01",
+    "name": "中央地域",
+    "position": {
+      "cartographicDegrees": [
+        139.325,
+        35.657,
+        0
+      ]
+    },
+    "label": {
+      "text": "中央地域",
+      "font": "16pt sans-serif",
+      "fillColor": {
+        "rgba": [
+          229,
+          57,
+          53,
+          255
+        ]
+      },
+      "outlineColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          220
+        ]
+      },
+      "outlineWidth": 3,
+      "style": "FILL_AND_OUTLINE",
+      "verticalOrigin": "BOTTOM",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -10
+        ]
+      },
+      "disableDepthTestDistance": 5000000
+    },
+    "point": {
+      "color": {
+        "rgba": [
+          229,
+          57,
+          53,
+          255
+        ]
+      },
+      "pixelSize": 10,
+      "outlineColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "outlineWidth": 2
+    }
+  },
+  {
+    "id": "region_02",
+    "name": "北部地域",
+    "position": {
+      "cartographicDegrees": [
+        139.33,
+        35.69,
+        0
+      ]
+    },
+    "label": {
+      "text": "北部地域",
+      "font": "16pt sans-serif",
+      "fillColor": {
+        "rgba": [
+          30,
+          136,
+          229,
+          255
+        ]
+      },
+      "outlineColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          220
+        ]
+      },
+      "outlineWidth": 3,
+      "style": "FILL_AND_OUTLINE",
+      "verticalOrigin": "BOTTOM",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -10
+        ]
+      },
+      "disableDepthTestDistance": 5000000
+    },
+    "point": {
+      "color": {
+        "rgba": [
+          30,
+          136,
+          229,
+          255
+        ]
+      },
+      "pixelSize": 10,
+      "outlineColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "outlineWidth": 2
+    }
+  },
+  {
+    "id": "region_03",
+    "name": "西部地域",
+    "position": {
+      "cartographicDegrees": [
+        139.27,
+        35.65,
+        0
+      ]
+    },
+    "label": {
+      "text": "西部地域",
+      "font": "16pt sans-serif",
+      "fillColor": {
+        "rgba": [
+          67,
+          160,
+          71,
+          255
+        ]
+      },
+      "outlineColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          220
+        ]
+      },
+      "outlineWidth": 3,
+      "style": "FILL_AND_OUTLINE",
+      "verticalOrigin": "BOTTOM",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -10
+        ]
+      },
+      "disableDepthTestDistance": 5000000
+    },
+    "point": {
+      "color": {
+        "rgba": [
+          67,
+          160,
+          71,
+          255
+        ]
+      },
+      "pixelSize": 10,
+      "outlineColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "outlineWidth": 2
+    }
+  },
+  {
+    "id": "region_04",
+    "name": "西南部地域",
+    "position": {
+      "cartographicDegrees": [
+        139.28,
+        35.625,
+        0
+      ]
+    },
+    "label": {
+      "text": "西南部地域",
+      "font": "16pt sans-serif",
+      "fillColor": {
+        "rgba": [
+          251,
+          140,
+          0,
+          255
+        ]
+      },
+      "outlineColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          220
+        ]
+      },
+      "outlineWidth": 3,
+      "style": "FILL_AND_OUTLINE",
+      "verticalOrigin": "BOTTOM",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -10
+        ]
+      },
+      "disableDepthTestDistance": 5000000
+    },
+    "point": {
+      "color": {
+        "rgba": [
+          251,
+          140,
+          0,
+          255
+        ]
+      },
+      "pixelSize": 10,
+      "outlineColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "outlineWidth": 2
+    }
+  },
+  {
+    "id": "region_05",
+    "name": "東南部地域",
+    "position": {
+      "cartographicDegrees": [
+        139.365,
+        35.62,
+        0
+      ]
+    },
+    "label": {
+      "text": "東南部地域",
+      "font": "16pt sans-serif",
+      "fillColor": {
+        "rgba": [
+          142,
+          36,
+          170,
+          255
+        ]
+      },
+      "outlineColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          220
+        ]
+      },
+      "outlineWidth": 3,
+      "style": "FILL_AND_OUTLINE",
+      "verticalOrigin": "BOTTOM",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -10
+        ]
+      },
+      "disableDepthTestDistance": 5000000
+    },
+    "point": {
+      "color": {
+        "rgba": [
+          142,
+          36,
+          170,
+          255
+        ]
+      },
+      "pixelSize": 10,
+      "outlineColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "outlineWidth": 2
+    }
+  },
+  {
+    "id": "region_06",
+    "name": "東部地域",
+    "position": {
+      "cartographicDegrees": [
+        139.37,
+        35.67,
+        0
+      ]
+    },
+    "label": {
+      "text": "東部地域",
+      "font": "16pt sans-serif",
+      "fillColor": {
+        "rgba": [
+          0,
+          172,
+          193,
+          255
+        ]
+      },
+      "outlineColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          220
+        ]
+      },
+      "outlineWidth": 3,
+      "style": "FILL_AND_OUTLINE",
+      "verticalOrigin": "BOTTOM",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -10
+        ]
+      },
+      "disableDepthTestDistance": 5000000
+    },
+    "point": {
+      "color": {
+        "rgba": [
+          0,
+          172,
+          193,
+          255
+        ]
+      },
+      "pixelSize": 10,
+      "outlineColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "outlineWidth": 2
+    }
+  }
+]

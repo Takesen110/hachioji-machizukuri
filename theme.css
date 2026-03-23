@@ -1,0 +1,14 @@
+/* 八王子市テーマ — theme.css */
+/* このファイルのみ自治体ごとに変更する */
+:root {
+  --primary: #1a3a6b;
+  --primary-light: #2d5aa0;
+  --primary-dark: #0f2647;
+  --accent: #e8a838;
+  --accent-light: #f5c96a;
+  --bg: #f3f5f8;
+  --card-bg: #ffffff;
+  --text: #2d3436;
+  --text-sub: #636e72;
+  --border: #dde3ea;
+}

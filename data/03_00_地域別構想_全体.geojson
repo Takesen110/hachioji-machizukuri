@@ -1,0 +1,111 @@
+{
+  "type": "FeatureCollection",
+  "properties": {
+    "name": "八王子市 地域別構想",
+    "description": "6つの地域の中心ポイント"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.325,
+          35.657
+        ]
+      },
+      "properties": {
+        "name": "中央地域",
+        "region_id": "01",
+        "marker-color": "#E53935",
+        "marker-size": "large",
+        "marker-symbol": "town-hall"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.33,
+          35.69
+        ]
+      },
+      "properties": {
+        "name": "北部地域",
+        "region_id": "02",
+        "marker-color": "#1E88E5",
+        "marker-size": "large",
+        "marker-symbol": "town-hall"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.27,
+          35.65
+        ]
+      },
+      "properties": {
+        "name": "西部地域",
+        "region_id": "03",
+        "marker-color": "#43A047",
+        "marker-size": "large",
+        "marker-symbol": "town-hall"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.28,
+          35.625
+        ]
+      },
+      "properties": {
+        "name": "西南部地域",
+        "region_id": "04",
+        "marker-color": "#FB8C00",
+        "marker-size": "large",
+        "marker-symbol": "town-hall"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.365,
+          35.62
+        ]
+      },
+      "properties": {
+        "name": "東南部地域",
+        "region_id": "05",
+        "marker-color": "#8E24AA",
+        "marker-size": "large",
+        "marker-symbol": "town-hall"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.37,
+          35.67
+        ]
+      },
+      "properties": {
+        "name": "東部地域",
+        "region_id": "06",
+        "marker-color": "#00ACC1",
+        "marker-size": "large",
+        "marker-symbol": "town-hall"
+      }
+    }
+  ]
+}

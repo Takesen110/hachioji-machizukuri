@@ -1,0 +1,907 @@
+[
+  {
+    "id": "document",
+    "name": "八王子市 主要まちづくり事業",
+    "version": "1.0"
+  },
+  {
+    "id": "project_00",
+    "name": "桑都の杜（旧医療刑務所跡地活用）",
+    "description": "5.2ha, 防災公園+ミュージアム+ライブラリ+交流スペース, PFI事業",
+    "position": {
+      "cartographicDegrees": [
+        139.3361369835948,
+        35.649261955063984,
+        0
+      ]
+    },
+    "billboard": {
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0OCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDQ4IDY0Ij4KICA8ZGVmcz4KICAgIDxmaWx0ZXIgaWQ9InNoYWRvdyIgeD0iLTIwJSIgeT0iLTIwJSIgd2lkdGg9IjE0MCUiIGhlaWdodD0iMTQwJSI+CiAgICAgIDxmZURyb3BTaGFkb3cgZHg9IjEiIGR5PSIxIiBzdGREZXZpYXRpb249IjIiIGZsb29kLWNvbG9yPSJyZ2JhKDAsMCwwLDAuNCkiLz4KICAgIDwvZmlsdGVyPgogIDwvZGVmcz4KICA8Y2lyY2xlIGN4PSIyNCIgY3k9IjI0IiByPSIyMiIgZmlsbD0icmdiKDc2LDE3NSw4MCkiIHN0cm9rZT0id2hpdGUiIHN0cm9rZS13aWR0aD0iMiIgZmlsdGVyPSJ1cmwoI3NoYWRvdykiLz4KICA8cG9seWdvbiBwb2ludHM9IjI0LDYwIDE2LDM0IDMyLDM0IiBmaWxsPSJyZ2IoNzYsMTc1LDgwKSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgPHRleHQgeD0iMjQiIHk9IjMwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0id2hpdGUiPuaLoDwvdGV4dD4KPC9zdmc+",
+      "verticalOrigin": "BOTTOM",
+      "scale": 1.0,
+      "heightReference": "CLAMP_TO_GROUND",
+      "disableDepthTestDistance": 5000000
+    },
+    "label": {
+      "text": "桑都の杜（旧医療刑務所跡地活用）（進行中）",
+      "font": "12pt sans-serif",
+      "fillColor": {
+        "rgba": [
+          76,
+          175,
+          80,
+          255
+        ]
+      },
+      "outlineColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          220
+        ]
+      },
+      "outlineWidth": 2,
+      "style": "FILL_AND_OUTLINE",
+      "verticalOrigin": "BOTTOM",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -68
+        ]
+      },
+      "heightReference": "CLAMP_TO_GROUND",
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "project_01",
+    "name": "とちの木通り歩行者空間整備",
+    "description": "JR八王子駅北口から北方向の幹線市道, 車中心から人中心への空間再構築",
+    "position": {
+      "cartographicDegrees": [
+        139.33809169356212,
+        35.6532308669538,
+        0
+      ]
+    },
+    "billboard": {
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0OCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDQ4IDY0Ij4KICA8ZGVmcz4KICAgIDxmaWx0ZXIgaWQ9InNoYWRvdyIgeD0iLTIwJSIgeT0iLTIwJSIgd2lkdGg9IjE0MCUiIGhlaWdodD0iMTQwJSI+CiAgICAgIDxmZURyb3BTaGFkb3cgZHg9IjEiIGR5PSIxIiBzdGREZXZpYXRpb249IjIiIGZsb29kLWNvbG9yPSJyZ2JhKDAsMCwwLDAuNCkiLz4KICAgIDwvZmlsdGVyPgogIDwvZGVmcz4KICA8Y2lyY2xlIGN4PSIyNCIgY3k9IjI0IiByPSIyMiIgZmlsbD0icmdiKDc2LDE3NSw4MCkiIHN0cm9rZT0id2hpdGUiIHN0cm9rZS13aWR0aD0iMiIgZmlsdGVyPSJ1cmwoI3NoYWRvdykiLz4KICA8cG9seWdvbiBwb2ludHM9IjI0LDYwIDE2LDM0IDMyLDM0IiBmaWxsPSJyZ2IoNzYsMTc1LDgwKSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgPHRleHQgeD0iMjQiIHk9IjMwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0id2hpdGUiPuKYhTwvdGV4dD4KPC9zdmc+",
+      "verticalOrigin": "BOTTOM",
+      "scale": 1.0,
+      "heightReference": "CLAMP_TO_GROUND",
+      "disableDepthTestDistance": 5000000
+    },
+    "label": {
+      "text": "とちの木通り歩行者空間整備（進行中）",
+      "font": "12pt sans-serif",
+      "fillColor": {
+        "rgba": [
+          76,
+          175,
+          80,
+          255
+        ]
+      },
+      "outlineColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          220
+        ]
+      },
+      "outlineWidth": 2,
+      "style": "FILL_AND_OUTLINE",
+      "verticalOrigin": "BOTTOM",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -68
+        ]
+      },
+      "heightReference": "CLAMP_TO_GROUND",
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "project_02",
+    "name": "旭町・明神町地区まちづくり",
+    "description": "たま未来メッセ(2022開業), えきまえテラス, 産業交流拠点の形成",
+    "position": {
+      "cartographicDegrees": [
+        139.342528,
+        35.6567549,
+        0
+      ]
+    },
+    "billboard": {
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0OCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDQ4IDY0Ij4KICA8ZGVmcz4KICAgIDxmaWx0ZXIgaWQ9InNoYWRvdyIgeD0iLTIwJSIgeT0iLTIwJSIgd2lkdGg9IjE0MCUiIGhlaWdodD0iMTQwJSI+CiAgICAgIDxmZURyb3BTaGFkb3cgZHg9IjEiIGR5PSIxIiBzdGREZXZpYXRpb249IjIiIGZsb29kLWNvbG9yPSJyZ2JhKDAsMCwwLDAuNCkiLz4KICAgIDwvZmlsdGVyPgogIDwvZGVmcz4KICA8Y2lyY2xlIGN4PSIyNCIgY3k9IjI0IiByPSIyMiIgZmlsbD0icmdiKDc2LDE3NSw4MCkiIHN0cm9rZT0id2hpdGUiIHN0cm9rZS13aWR0aD0iMiIgZmlsdGVyPSJ1cmwoI3NoYWRvdykiLz4KICA8cG9seWdvbiBwb2ludHM9IjI0LDYwIDE2LDM0IDMyLDM0IiBmaWxsPSJyZ2IoNzYsMTc1LDgwKSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgPHRleHQgeD0iMjQiIHk9IjMwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0id2hpdGUiPuaLoDwvdGV4dD4KPC9zdmc+",
+      "verticalOrigin": "BOTTOM",
+      "scale": 1.0,
+      "heightReference": "CLAMP_TO_GROUND",
+      "disableDepthTestDistance": 5000000
+    },
+    "label": {
+      "text": "旭町・明神町地区まちづくり（進行中）",
+      "font": "12pt sans-serif",
+      "fillColor": {
+        "rgba": [
+          76,
+          175,
+          80,
+          255
+        ]
+      },
+      "outlineColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          220
+        ]
+      },
+      "outlineWidth": 2,
+      "style": "FILL_AND_OUTLINE",
+      "verticalOrigin": "BOTTOM",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -68
+        ]
+      },
+      "heightReference": "CLAMP_TO_GROUND",
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "project_03",
+    "name": "マルベリーブリッジ延伸",
+    "description": "JR八王子駅北口の歩行者デッキ, ユーロード方面への延伸",
+    "position": {
+      "cartographicDegrees": [
+        139.3394669,
+        35.6565,
+        0
+      ]
+    },
+    "billboard": {
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0OCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDQ4IDY0Ij4KICA8ZGVmcz4KICAgIDxmaWx0ZXIgaWQ9InNoYWRvdyIgeD0iLTIwJSIgeT0iLTIwJSIgd2lkdGg9IjE0MCUiIGhlaWdodD0iMTQwJSI+CiAgICAgIDxmZURyb3BTaGFkb3cgZHg9IjEiIGR5PSIxIiBzdGREZXZpYXRpb249IjIiIGZsb29kLWNvbG9yPSJyZ2JhKDAsMCwwLDAuNCkiLz4KICAgIDwvZmlsdGVyPgogIDwvZGVmcz4KICA8Y2lyY2xlIGN4PSIyNCIgY3k9IjI0IiByPSIyMiIgZmlsbD0icmdiKDc2LDE3NSw4MCkiIHN0cm9rZT0id2hpdGUiIHN0cm9rZS13aWR0aD0iMiIgZmlsdGVyPSJ1cmwoI3NoYWRvdykiLz4KICA8cG9seWdvbiBwb2ludHM9IjI0LDYwIDE2LDM0IDMyLDM0IiBmaWxsPSJyZ2IoNzYsMTc1LDgwKSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgPHRleHQgeD0iMjQiIHk9IjMwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0id2hpdGUiPuKYhTwvdGV4dD4KPC9zdmc+",
+      "verticalOrigin": "BOTTOM",
+      "scale": 1.0,
+      "heightReference": "CLAMP_TO_GROUND",
+      "disableDepthTestDistance": 5000000
+    },
+    "label": {
+      "text": "マルベリーブリッジ延伸（進行中）",
+      "font": "12pt sans-serif",
+      "fillColor": {
+        "rgba": [
+          76,
+          175,
+          80,
+          255
+        ]
+      },
+      "outlineColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          220
+        ]
+      },
+      "outlineWidth": 2,
+      "style": "FILL_AND_OUTLINE",
+      "verticalOrigin": "BOTTOM",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -68
+        ]
+      },
+      "heightReference": "CLAMP_TO_GROUND",
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "project_04",
+    "name": "西八王子駅周辺まちづくり方針",
+    "description": "市街地総合再生基本計画（2025策定）, 駅前の回遊性向上と地域拠点の魅力向上",
+    "position": {
+      "cartographicDegrees": [
+        139.3124161,
+        35.6565227,
+        0
+      ]
+    },
+    "billboard": {
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0OCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDQ4IDY0Ij4KICA8ZGVmcz4KICAgIDxmaWx0ZXIgaWQ9InNoYWRvdyIgeD0iLTIwJSIgeT0iLTIwJSIgd2lkdGg9IjE0MCUiIGhlaWdodD0iMTQwJSI+CiAgICAgIDxmZURyb3BTaGFkb3cgZHg9IjEiIGR5PSIxIiBzdGREZXZpYXRpb249IjIiIGZsb29kLWNvbG9yPSJyZ2JhKDAsMCwwLDAuNCkiLz4KICAgIDwvZmlsdGVyPgogIDwvZGVmcz4KICA8Y2lyY2xlIGN4PSIyNCIgY3k9IjI0IiByPSIyMiIgZmlsbD0icmdiKDI1NSwxNTIsMCkiIHN0cm9rZT0id2hpdGUiIHN0cm9rZS13aWR0aD0iMiIgZmlsdGVyPSJ1cmwoI3NoYWRvdykiLz4KICA8cG9seWdvbiBwb2ludHM9IjI0LDYwIDE2LDM0IDMyLDM0IiBmaWxsPSJyZ2IoMjU1LDE1MiwwKSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgPHRleHQgeD0iMjQiIHk9IjMwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0id2hpdGUiPuKYhTwvdGV4dD4KPC9zdmc+",
+      "verticalOrigin": "BOTTOM",
+      "scale": 1.0,
+      "heightReference": "CLAMP_TO_GROUND",
+      "disableDepthTestDistance": 5000000
+    },
+    "label": {
+      "text": "西八王子駅周辺まちづくり方針（計画中）",
+      "font": "12pt sans-serif",
+      "fillColor": {
+        "rgba": [
+          255,
+          152,
+          0,
+          255
+        ]
+      },
+      "outlineColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          220
+        ]
+      },
+      "outlineWidth": 2,
+      "style": "FILL_AND_OUTLINE",
+      "verticalOrigin": "BOTTOM",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -68
+        ]
+      },
+      "heightReference": "CLAMP_TO_GROUND",
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "project_05",
+    "name": "川口物流拠点（川口土地区画整理）",
+    "description": "約172ha, 物流機能+自然環境保全, 圏央道アクセス活用",
+    "position": {
+      "cartographicDegrees": [
+        139.280731,
+        35.694389,
+        0
+      ]
+    },
+    "billboard": {
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0OCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDQ4IDY0Ij4KICA8ZGVmcz4KICAgIDxmaWx0ZXIgaWQ9InNoYWRvdyIgeD0iLTIwJSIgeT0iLTIwJSIgd2lkdGg9IjE0MCUiIGhlaWdodD0iMTQwJSI+CiAgICAgIDxmZURyb3BTaGFkb3cgZHg9IjEiIGR5PSIxIiBzdGREZXZpYXRpb249IjIiIGZsb29kLWNvbG9yPSJyZ2JhKDAsMCwwLDAuNCkiLz4KICAgIDwvZmlsdGVyPgogIDwvZGVmcz4KICA8Y2lyY2xlIGN4PSIyNCIgY3k9IjI0IiByPSIyMiIgZmlsbD0icmdiKDc2LDE3NSw4MCkiIHN0cm9rZT0id2hpdGUiIHN0cm9rZS13aWR0aD0iMiIgZmlsdGVyPSJ1cmwoI3NoYWRvdykiLz4KICA8cG9seWdvbiBwb2ludHM9IjI0LDYwIDE2LDM0IDMyLDM0IiBmaWxsPSJyZ2IoNzYsMTc1LDgwKSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgPHRleHQgeD0iMjQiIHk9IjMwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0id2hpdGUiPuKYhTwvdGV4dD4KPC9zdmc+",
+      "verticalOrigin": "BOTTOM",
+      "scale": 1.0,
+      "heightReference": "CLAMP_TO_GROUND",
+      "disableDepthTestDistance": 5000000
+    },
+    "label": {
+      "text": "川口物流拠点（川口土地区画整理）（進行中）",
+      "font": "12pt sans-serif",
+      "fillColor": {
+        "rgba": [
+          76,
+          175,
+          80,
+          255
+        ]
+      },
+      "outlineColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          220
+        ]
+      },
+      "outlineWidth": 2,
+      "style": "FILL_AND_OUTLINE",
+      "verticalOrigin": "BOTTOM",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -68
+        ]
+      },
+      "heightReference": "CLAMP_TO_GROUND",
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "project_06",
+    "name": "採石場の土地利用転換",
+    "description": "北西部丘陵エリアの採石場跡地, 新たな土地利用の検討",
+    "position": {
+      "cartographicDegrees": [
+        139.287,
+        35.682,
+        0
+      ]
+    },
+    "billboard": {
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0OCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDQ4IDY0Ij4KICA8ZGVmcz4KICAgIDxmaWx0ZXIgaWQ9InNoYWRvdyIgeD0iLTIwJSIgeT0iLTIwJSIgd2lkdGg9IjE0MCUiIGhlaWdodD0iMTQwJSI+CiAgICAgIDxmZURyb3BTaGFkb3cgZHg9IjEiIGR5PSIxIiBzdGREZXZpYXRpb249IjIiIGZsb29kLWNvbG9yPSJyZ2JhKDAsMCwwLDAuNCkiLz4KICAgIDwvZmlsdGVyPgogIDwvZGVmcz4KICA8Y2lyY2xlIGN4PSIyNCIgY3k9IjI0IiByPSIyMiIgZmlsbD0icmdiKDI1NSwxNTIsMCkiIHN0cm9rZT0id2hpdGUiIHN0cm9rZS13aWR0aD0iMiIgZmlsdGVyPSJ1cmwoI3NoYWRvdykiLz4KICA8cG9seWdvbiBwb2ludHM9IjI0LDYwIDE2LDM0IDMyLDM0IiBmaWxsPSJyZ2IoMjU1LDE1MiwwKSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgPHRleHQgeD0iMjQiIHk9IjMwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0id2hpdGUiPuKYhTwvdGV4dD4KPC9zdmc+",
+      "verticalOrigin": "BOTTOM",
+      "scale": 1.0,
+      "heightReference": "CLAMP_TO_GROUND",
+      "disableDepthTestDistance": 5000000
+    },
+    "label": {
+      "text": "採石場の土地利用転換（計画中）",
+      "font": "12pt sans-serif",
+      "fillColor": {
+        "rgba": [
+          255,
+          152,
+          0,
+          255
+        ]
+      },
+      "outlineColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          220
+        ]
+      },
+      "outlineWidth": 2,
+      "style": "FILL_AND_OUTLINE",
+      "verticalOrigin": "BOTTOM",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -68
+        ]
+      },
+      "heightReference": "CLAMP_TO_GROUND",
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "project_07",
+    "name": "北西部幹線道路 沿道の土地利用",
+    "description": "工業・研究開発系の産業集積, 幹線道路沿道の計画的土地利用",
+    "position": {
+      "cartographicDegrees": [
+        139.28,
+        35.675,
+        0
+      ]
+    },
+    "billboard": {
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0OCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDQ4IDY0Ij4KICA8ZGVmcz4KICAgIDxmaWx0ZXIgaWQ9InNoYWRvdyIgeD0iLTIwJSIgeT0iLTIwJSIgd2lkdGg9IjE0MCUiIGhlaWdodD0iMTQwJSI+CiAgICAgIDxmZURyb3BTaGFkb3cgZHg9IjEiIGR5PSIxIiBzdGREZXZpYXRpb249IjIiIGZsb29kLWNvbG9yPSJyZ2JhKDAsMCwwLDAuNCkiLz4KICAgIDwvZmlsdGVyPgogIDwvZGVmcz4KICA8Y2lyY2xlIGN4PSIyNCIgY3k9IjI0IiByPSIyMiIgZmlsbD0icmdiKDc2LDE3NSw4MCkiIHN0cm9rZT0id2hpdGUiIHN0cm9rZS13aWR0aD0iMiIgZmlsdGVyPSJ1cmwoI3NoYWRvdykiLz4KICA8cG9seWdvbiBwb2ludHM9IjI0LDYwIDE2LDM0IDMyLDM0IiBmaWxsPSJyZ2IoNzYsMTc1LDgwKSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgPHRleHQgeD0iMjQiIHk9IjMwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0id2hpdGUiPuKYhTwvdGV4dD4KPC9zdmc+",
+      "verticalOrigin": "BOTTOM",
+      "scale": 1.0,
+      "heightReference": "CLAMP_TO_GROUND",
+      "disableDepthTestDistance": 5000000
+    },
+    "label": {
+      "text": "北西部幹線道路 沿道の土地利用（進行中）",
+      "font": "12pt sans-serif",
+      "fillColor": {
+        "rgba": [
+          76,
+          175,
+          80,
+          255
+        ]
+      },
+      "outlineColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          220
+        ]
+      },
+      "outlineWidth": 2,
+      "style": "FILL_AND_OUTLINE",
+      "verticalOrigin": "BOTTOM",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -68
+        ]
+      },
+      "heightReference": "CLAMP_TO_GROUND",
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "project_08",
+    "name": "高尾駅北口駅前広場・南北自由通路整備",
+    "description": "高尾駅の駅前広場再整備と南北自由通路の新設",
+    "position": {
+      "cartographicDegrees": [
+        139.2816337,
+        35.64166,
+        0
+      ]
+    },
+    "billboard": {
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0OCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDQ4IDY0Ij4KICA8ZGVmcz4KICAgIDxmaWx0ZXIgaWQ9InNoYWRvdyIgeD0iLTIwJSIgeT0iLTIwJSIgd2lkdGg9IjE0MCUiIGhlaWdodD0iMTQwJSI+CiAgICAgIDxmZURyb3BTaGFkb3cgZHg9IjEiIGR5PSIxIiBzdGREZXZpYXRpb249IjIiIGZsb29kLWNvbG9yPSJyZ2JhKDAsMCwwLDAuNCkiLz4KICAgIDwvZmlsdGVyPgogIDwvZGVmcz4KICA8Y2lyY2xlIGN4PSIyNCIgY3k9IjI0IiByPSIyMiIgZmlsbD0icmdiKDc2LDE3NSw4MCkiIHN0cm9rZT0id2hpdGUiIHN0cm9rZS13aWR0aD0iMiIgZmlsdGVyPSJ1cmwoI3NoYWRvdykiLz4KICA8cG9seWdvbiBwb2ludHM9IjI0LDYwIDE2LDM0IDMyLDM0IiBmaWxsPSJyZ2IoNzYsMTc1LDgwKSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgPHRleHQgeD0iMjQiIHk9IjMwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0id2hpdGUiPuKYhTwvdGV4dD4KPC9zdmc+",
+      "verticalOrigin": "BOTTOM",
+      "scale": 1.0,
+      "heightReference": "CLAMP_TO_GROUND",
+      "disableDepthTestDistance": 5000000
+    },
+    "label": {
+      "text": "高尾駅北口駅前広場・南北自由通路整備（進行中）",
+      "font": "12pt sans-serif",
+      "fillColor": {
+        "rgba": [
+          76,
+          175,
+          80,
+          255
+        ]
+      },
+      "outlineColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          220
+        ]
+      },
+      "outlineWidth": 2,
+      "style": "FILL_AND_OUTLINE",
+      "verticalOrigin": "BOTTOM",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -68
+        ]
+      },
+      "heightReference": "CLAMP_TO_GROUND",
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "project_09",
+    "name": "高尾山周辺 観光まちづくり",
+    "description": "歴史・文化・自然を活かした観光振興, 屋外広告物ルール策定済",
+    "position": {
+      "cartographicDegrees": [
+        139.2436878,
+        35.6252267,
+        0
+      ]
+    },
+    "billboard": {
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0OCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDQ4IDY0Ij4KICA8ZGVmcz4KICAgIDxmaWx0ZXIgaWQ9InNoYWRvdyIgeD0iLTIwJSIgeT0iLTIwJSIgd2lkdGg9IjE0MCUiIGhlaWdodD0iMTQwJSI+CiAgICAgIDxmZURyb3BTaGFkb3cgZHg9IjEiIGR5PSIxIiBzdGREZXZpYXRpb249IjIiIGZsb29kLWNvbG9yPSJyZ2JhKDAsMCwwLDAuNCkiLz4KICAgIDwvZmlsdGVyPgogIDwvZGVmcz4KICA8Y2lyY2xlIGN4PSIyNCIgY3k9IjI0IiByPSIyMiIgZmlsbD0icmdiKDc2LDE3NSw4MCkiIHN0cm9rZT0id2hpdGUiIHN0cm9rZS13aWR0aD0iMiIgZmlsdGVyPSJ1cmwoI3NoYWRvdykiLz4KICA8cG9seWdvbiBwb2ludHM9IjI0LDYwIDE2LDM0IDMyLDM0IiBmaWxsPSJyZ2IoNzYsMTc1LDgwKSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgPHRleHQgeD0iMjQiIHk9IjMwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0id2hpdGUiPuKYhTwvdGV4dD4KPC9zdmc+",
+      "verticalOrigin": "BOTTOM",
+      "scale": 1.0,
+      "heightReference": "CLAMP_TO_GROUND",
+      "disableDepthTestDistance": 5000000
+    },
+    "label": {
+      "text": "高尾山周辺 観光まちづくり（進行中）",
+      "font": "12pt sans-serif",
+      "fillColor": {
+        "rgba": [
+          76,
+          175,
+          80,
+          255
+        ]
+      },
+      "outlineColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          220
+        ]
+      },
+      "outlineWidth": 2,
+      "style": "FILL_AND_OUTLINE",
+      "verticalOrigin": "BOTTOM",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -68
+        ]
+      },
+      "heightReference": "CLAMP_TO_GROUND",
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "project_10",
+    "name": "（仮称）戸沢トンネル等整備",
+    "description": "八王子市西南部の道路ネットワーク強化",
+    "position": {
+      "cartographicDegrees": [
+        139.254200186021,
+        35.70392752000289,
+        0
+      ]
+    },
+    "billboard": {
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0OCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDQ4IDY0Ij4KICA8ZGVmcz4KICAgIDxmaWx0ZXIgaWQ9InNoYWRvdyIgeD0iLTIwJSIgeT0iLTIwJSIgd2lkdGg9IjE0MCUiIGhlaWdodD0iMTQwJSI+CiAgICAgIDxmZURyb3BTaGFkb3cgZHg9IjEiIGR5PSIxIiBzdGREZXZpYXRpb249IjIiIGZsb29kLWNvbG9yPSJyZ2JhKDAsMCwwLDAuNCkiLz4KICAgIDwvZmlsdGVyPgogIDwvZGVmcz4KICA8Y2lyY2xlIGN4PSIyNCIgY3k9IjI0IiByPSIyMiIgZmlsbD0icmdiKDI1NSwxNTIsMCkiIHN0cm9rZT0id2hpdGUiIHN0cm9rZS13aWR0aD0iMiIgZmlsdGVyPSJ1cmwoI3NoYWRvdykiLz4KICA8cG9seWdvbiBwb2ludHM9IjI0LDYwIDE2LDM0IDMyLDM0IiBmaWxsPSJyZ2IoMjU1LDE1MiwwKSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgPHRleHQgeD0iMjQiIHk9IjMwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0id2hpdGUiPuKYhTwvdGV4dD4KPC9zdmc+",
+      "verticalOrigin": "BOTTOM",
+      "scale": 1.0,
+      "heightReference": "CLAMP_TO_GROUND",
+      "disableDepthTestDistance": 5000000
+    },
+    "label": {
+      "text": "（仮称）戸沢トンネル等整備（計画中）",
+      "font": "12pt sans-serif",
+      "fillColor": {
+        "rgba": [
+          255,
+          152,
+          0,
+          255
+        ]
+      },
+      "outlineColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          220
+        ]
+      },
+      "outlineWidth": 2,
+      "style": "FILL_AND_OUTLINE",
+      "verticalOrigin": "BOTTOM",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -68
+        ]
+      },
+      "heightReference": "CLAMP_TO_GROUND",
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "project_11",
+    "name": "リニア中央新幹線（広域）",
+    "description": "市域西南部を通過想定, 周辺まちづくりへの波及効果",
+    "position": {
+      "cartographicDegrees": [
+        139.28,
+        35.62,
+        0
+      ]
+    },
+    "billboard": {
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0OCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDQ4IDY0Ij4KICA8ZGVmcz4KICAgIDxmaWx0ZXIgaWQ9InNoYWRvdyIgeD0iLTIwJSIgeT0iLTIwJSIgd2lkdGg9IjE0MCUiIGhlaWdodD0iMTQwJSI+CiAgICAgIDxmZURyb3BTaGFkb3cgZHg9IjEiIGR5PSIxIiBzdGREZXZpYXRpb249IjIiIGZsb29kLWNvbG9yPSJyZ2JhKDAsMCwwLDAuNCkiLz4KICAgIDwvZmlsdGVyPgogIDwvZGVmcz4KICA8Y2lyY2xlIGN4PSIyNCIgY3k9IjI0IiByPSIyMiIgZmlsbD0icmdiKDI1NSwxNTIsMCkiIHN0cm9rZT0id2hpdGUiIHN0cm9rZS13aWR0aD0iMiIgZmlsdGVyPSJ1cmwoI3NoYWRvdykiLz4KICA8cG9seWdvbiBwb2ludHM9IjI0LDYwIDE2LDM0IDMyLDM0IiBmaWxsPSJyZ2IoMjU1LDE1MiwwKSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgPHRleHQgeD0iMjQiIHk9IjMwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0id2hpdGUiPuKYhTwvdGV4dD4KPC9zdmc+",
+      "verticalOrigin": "BOTTOM",
+      "scale": 1.0,
+      "heightReference": "CLAMP_TO_GROUND",
+      "disableDepthTestDistance": 5000000
+    },
+    "label": {
+      "text": "リニア中央新幹線（広域）（計画中）",
+      "font": "12pt sans-serif",
+      "fillColor": {
+        "rgba": [
+          255,
+          152,
+          0,
+          255
+        ]
+      },
+      "outlineColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          220
+        ]
+      },
+      "outlineWidth": 2,
+      "style": "FILL_AND_OUTLINE",
+      "verticalOrigin": "BOTTOM",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -68
+        ]
+      },
+      "heightReference": "CLAMP_TO_GROUND",
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "project_12",
+    "name": "北野下水処理場・清掃工場跡地活用",
+    "description": "7.5ha(本場5.5ha+分場2.0ha), 「産業と都市の共生」「環境の再生」, 市民WS・サウンディング調査実施",
+    "position": {
+      "cartographicDegrees": [
+        139.352912,
+        35.650173,
+        0
+      ]
+    },
+    "billboard": {
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0OCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDQ4IDY0Ij4KICA8ZGVmcz4KICAgIDxmaWx0ZXIgaWQ9InNoYWRvdyIgeD0iLTIwJSIgeT0iLTIwJSIgd2lkdGg9IjE0MCUiIGhlaWdodD0iMTQwJSI+CiAgICAgIDxmZURyb3BTaGFkb3cgZHg9IjEiIGR5PSIxIiBzdGREZXZpYXRpb249IjIiIGZsb29kLWNvbG9yPSJyZ2JhKDAsMCwwLDAuNCkiLz4KICAgIDwvZmlsdGVyPgogIDwvZGVmcz4KICA8Y2lyY2xlIGN4PSIyNCIgY3k9IjI0IiByPSIyMiIgZmlsbD0icmdiKDE1NiwzOSwxNzYpIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjIiIGZpbHRlcj0idXJsKCNzaGFkb3cpIi8+CiAgPHBvbHlnb24gcG9pbnRzPSIyNCw2MCAxNiwzNCAzMiwzNCIgZmlsbD0icmdiKDE1NiwzOSwxNzYpIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjEiLz4KICA8dGV4dCB4PSIyNCIgeT0iMzAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSJ3aGl0ZSI+4piFPC90ZXh0Pgo8L3N2Zz4=",
+      "verticalOrigin": "BOTTOM",
+      "scale": 1.0,
+      "heightReference": "CLAMP_TO_GROUND",
+      "disableDepthTestDistance": 5000000
+    },
+    "label": {
+      "text": "北野下水処理場・清掃工場跡地活用（構想段階）",
+      "font": "12pt sans-serif",
+      "fillColor": {
+        "rgba": [
+          156,
+          39,
+          176,
+          255
+        ]
+      },
+      "outlineColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          220
+        ]
+      },
+      "outlineWidth": 2,
+      "style": "FILL_AND_OUTLINE",
+      "verticalOrigin": "BOTTOM",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -68
+        ]
+      },
+      "heightReference": "CLAMP_TO_GROUND",
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "project_13",
+    "name": "多摩都市モノレール 八王子ルート",
+    "description": "多摩センター〜八王子駅 約17km, 南大沢・八王子みなみ野経由, 事業化未定",
+    "position": {
+      "cartographicDegrees": [
+        139.3309341,
+        35.6312559,
+        0
+      ]
+    },
+    "billboard": {
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0OCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDQ4IDY0Ij4KICA8ZGVmcz4KICAgIDxmaWx0ZXIgaWQ9InNoYWRvdyIgeD0iLTIwJSIgeT0iLTIwJSIgd2lkdGg9IjE0MCUiIGhlaWdodD0iMTQwJSI+CiAgICAgIDxmZURyb3BTaGFkb3cgZHg9IjEiIGR5PSIxIiBzdGREZXZpYXRpb249IjIiIGZsb29kLWNvbG9yPSJyZ2JhKDAsMCwwLDAuNCkiLz4KICAgIDwvZmlsdGVyPgogIDwvZGVmcz4KICA8Y2lyY2xlIGN4PSIyNCIgY3k9IjI0IiByPSIyMiIgZmlsbD0icmdiKDE1NiwzOSwxNzYpIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjIiIGZpbHRlcj0idXJsKCNzaGFkb3cpIi8+CiAgPHBvbHlnb24gcG9pbnRzPSIyNCw2MCAxNiwzNCAzMiwzNCIgZmlsbD0icmdiKDE1NiwzOSwxNzYpIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjEiLz4KICA8dGV4dCB4PSIyNCIgeT0iMzAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSJ3aGl0ZSI+4piFPC90ZXh0Pgo8L3N2Zz4=",
+      "verticalOrigin": "BOTTOM",
+      "scale": 1.0,
+      "heightReference": "CLAMP_TO_GROUND",
+      "disableDepthTestDistance": 5000000
+    },
+    "label": {
+      "text": "多摩都市モノレール 八王子ルート（構想段階）",
+      "font": "12pt sans-serif",
+      "fillColor": {
+        "rgba": [
+          156,
+          39,
+          176,
+          255
+        ]
+      },
+      "outlineColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          220
+        ]
+      },
+      "outlineWidth": 2,
+      "style": "FILL_AND_OUTLINE",
+      "verticalOrigin": "BOTTOM",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -68
+        ]
+      },
+      "heightReference": "CLAMP_TO_GROUND",
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "project_14",
+    "name": "八王子南バイパスの整備",
+    "description": "国道20号バイパス 延長9.6km, 圏央道アクセス道路",
+    "position": {
+      "cartographicDegrees": [
+        139.34,
+        35.625,
+        0
+      ]
+    },
+    "billboard": {
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0OCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDQ4IDY0Ij4KICA8ZGVmcz4KICAgIDxmaWx0ZXIgaWQ9InNoYWRvdyIgeD0iLTIwJSIgeT0iLTIwJSIgd2lkdGg9IjE0MCUiIGhlaWdodD0iMTQwJSI+CiAgICAgIDxmZURyb3BTaGFkb3cgZHg9IjEiIGR5PSIxIiBzdGREZXZpYXRpb249IjIiIGZsb29kLWNvbG9yPSJyZ2JhKDAsMCwwLDAuNCkiLz4KICAgIDwvZmlsdGVyPgogIDwvZGVmcz4KICA8Y2lyY2xlIGN4PSIyNCIgY3k9IjI0IiByPSIyMiIgZmlsbD0icmdiKDc2LDE3NSw4MCkiIHN0cm9rZT0id2hpdGUiIHN0cm9rZS13aWR0aD0iMiIgZmlsdGVyPSJ1cmwoI3NoYWRvdykiLz4KICA8cG9seWdvbiBwb2ludHM9IjI0LDYwIDE2LDM0IDMyLDM0IiBmaWxsPSJyZ2IoNzYsMTc1LDgwKSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgPHRleHQgeD0iMjQiIHk9IjMwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0id2hpdGUiPuKYhTwvdGV4dD4KPC9zdmc+",
+      "verticalOrigin": "BOTTOM",
+      "scale": 1.0,
+      "heightReference": "CLAMP_TO_GROUND",
+      "disableDepthTestDistance": 5000000
+    },
+    "label": {
+      "text": "八王子南バイパスの整備（進行中）",
+      "font": "12pt sans-serif",
+      "fillColor": {
+        "rgba": [
+          76,
+          175,
+          80,
+          255
+        ]
+      },
+      "outlineColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          220
+        ]
+      },
+      "outlineWidth": 2,
+      "style": "FILL_AND_OUTLINE",
+      "verticalOrigin": "BOTTOM",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -68
+        ]
+      },
+      "heightReference": "CLAMP_TO_GROUND",
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "project_15",
+    "name": "八王子IC周辺地区土地区画整理",
+    "description": "広域交通結節点の産業・物流機能強化, 宇津木地区55ha含む",
+    "position": {
+      "cartographicDegrees": [
+        139.349913,
+        35.681344,
+        0
+      ]
+    },
+    "billboard": {
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0OCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDQ4IDY0Ij4KICA8ZGVmcz4KICAgIDxmaWx0ZXIgaWQ9InNoYWRvdyIgeD0iLTIwJSIgeT0iLTIwJSIgd2lkdGg9IjE0MCUiIGhlaWdodD0iMTQwJSI+CiAgICAgIDxmZURyb3BTaGFkb3cgZHg9IjEiIGR5PSIxIiBzdGREZXZpYXRpb249IjIiIGZsb29kLWNvbG9yPSJyZ2JhKDAsMCwwLDAuNCkiLz4KICAgIDwvZmlsdGVyPgogIDwvZGVmcz4KICA8Y2lyY2xlIGN4PSIyNCIgY3k9IjI0IiByPSIyMiIgZmlsbD0icmdiKDc2LDE3NSw4MCkiIHN0cm9rZT0id2hpdGUiIHN0cm9rZS13aWR0aD0iMiIgZmlsdGVyPSJ1cmwoI3NoYWRvdykiLz4KICA8cG9seWdvbiBwb2ludHM9IjI0LDYwIDE2LDM0IDMyLDM0IiBmaWxsPSJyZ2IoNzYsMTc1LDgwKSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgPHRleHQgeD0iMjQiIHk9IjMwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0id2hpdGUiPuKYhTwvdGV4dD4KPC9zdmc+",
+      "verticalOrigin": "BOTTOM",
+      "scale": 1.0,
+      "heightReference": "CLAMP_TO_GROUND",
+      "disableDepthTestDistance": 5000000
+    },
+    "label": {
+      "text": "八王子IC周辺地区土地区画整理（進行中）",
+      "font": "12pt sans-serif",
+      "fillColor": {
+        "rgba": [
+          76,
+          175,
+          80,
+          255
+        ]
+      },
+      "outlineColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          220
+        ]
+      },
+      "outlineWidth": 2,
+      "style": "FILL_AND_OUTLINE",
+      "verticalOrigin": "BOTTOM",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -68
+        ]
+      },
+      "heightReference": "CLAMP_TO_GROUND",
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "project_16",
+    "name": "八王子西IC北地区 地区計画",
+    "description": "IC沿道の産業系土地利用",
+    "position": {
+      "cartographicDegrees": [
+        139.2364,
+        35.694052,
+        0
+      ]
+    },
+    "billboard": {
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0OCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDQ4IDY0Ij4KICA8ZGVmcz4KICAgIDxmaWx0ZXIgaWQ9InNoYWRvdyIgeD0iLTIwJSIgeT0iLTIwJSIgd2lkdGg9IjE0MCUiIGhlaWdodD0iMTQwJSI+CiAgICAgIDxmZURyb3BTaGFkb3cgZHg9IjEiIGR5PSIxIiBzdGREZXZpYXRpb249IjIiIGZsb29kLWNvbG9yPSJyZ2JhKDAsMCwwLDAuNCkiLz4KICAgIDwvZmlsdGVyPgogIDwvZGVmcz4KICA8Y2lyY2xlIGN4PSIyNCIgY3k9IjI0IiByPSIyMiIgZmlsbD0icmdiKDc2LDE3NSw4MCkiIHN0cm9rZT0id2hpdGUiIHN0cm9rZS13aWR0aD0iMiIgZmlsdGVyPSJ1cmwoI3NoYWRvdykiLz4KICA8cG9seWdvbiBwb2ludHM9IjI0LDYwIDE2LDM0IDMyLDM0IiBmaWxsPSJyZ2IoNzYsMTc1LDgwKSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgPHRleHQgeD0iMjQiIHk9IjMwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0id2hpdGUiPuKYhTwvdGV4dD4KPC9zdmc+",
+      "verticalOrigin": "BOTTOM",
+      "scale": 1.0,
+      "heightReference": "CLAMP_TO_GROUND",
+      "disableDepthTestDistance": 5000000
+    },
+    "label": {
+      "text": "八王子西IC北地区 地区計画（進行中）",
+      "font": "12pt sans-serif",
+      "fillColor": {
+        "rgba": [
+          76,
+          175,
+          80,
+          255
+        ]
+      },
+      "outlineColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          220
+        ]
+      },
+      "outlineWidth": 2,
+      "style": "FILL_AND_OUTLINE",
+      "verticalOrigin": "BOTTOM",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -68
+        ]
+      },
+      "heightReference": "CLAMP_TO_GROUND",
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "project_17",
+    "name": "民間商業施設整備（IC周辺）",
+    "description": "八王子IC周辺への商業施設誘致",
+    "position": {
+      "cartographicDegrees": [
+        139.358,
+        35.676,
+        0
+      ]
+    },
+    "billboard": {
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0OCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDQ4IDY0Ij4KICA8ZGVmcz4KICAgIDxmaWx0ZXIgaWQ9InNoYWRvdyIgeD0iLTIwJSIgeT0iLTIwJSIgd2lkdGg9IjE0MCUiIGhlaWdodD0iMTQwJSI+CiAgICAgIDxmZURyb3BTaGFkb3cgZHg9IjEiIGR5PSIxIiBzdGREZXZpYXRpb249IjIiIGZsb29kLWNvbG9yPSJyZ2JhKDAsMCwwLDAuNCkiLz4KICAgIDwvZmlsdGVyPgogIDwvZGVmcz4KICA8Y2lyY2xlIGN4PSIyNCIgY3k9IjI0IiByPSIyMiIgZmlsbD0icmdiKDI1NSwxNTIsMCkiIHN0cm9rZT0id2hpdGUiIHN0cm9rZS13aWR0aD0iMiIgZmlsdGVyPSJ1cmwoI3NoYWRvdykiLz4KICA8cG9seWdvbiBwb2ludHM9IjI0LDYwIDE2LDM0IDMyLDM0IiBmaWxsPSJyZ2IoMjU1LDE1MiwwKSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgPHRleHQgeD0iMjQiIHk9IjMwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0id2hpdGUiPuKYhTwvdGV4dD4KPC9zdmc+",
+      "verticalOrigin": "BOTTOM",
+      "scale": 1.0,
+      "heightReference": "CLAMP_TO_GROUND",
+      "disableDepthTestDistance": 5000000
+    },
+    "label": {
+      "text": "民間商業施設整備（IC周辺）（計画中）",
+      "font": "12pt sans-serif",
+      "fillColor": {
+        "rgba": [
+          255,
+          152,
+          0,
+          255
+        ]
+      },
+      "outlineColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          220
+        ]
+      },
+      "outlineWidth": 2,
+      "style": "FILL_AND_OUTLINE",
+      "verticalOrigin": "BOTTOM",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -68
+        ]
+      },
+      "heightReference": "CLAMP_TO_GROUND",
+      "disableDepthTestDistance": 5000000
+    }
+  }
+]

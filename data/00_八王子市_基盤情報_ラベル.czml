@@ -1,0 +1,983 @@
+[
+  {
+    "id": "document",
+    "name": "八王子市 基盤情報ラベル",
+    "version": "1.0"
+  },
+  {
+    "id": "landmark_00",
+    "name": "JR八王子駅",
+    "position": {
+      "cartographicDegrees": [
+        139.3394669,
+        35.655389,
+        0
+      ]
+    },
+    "label": {
+      "text": "JR八王子駅",
+      "font": "14pt sans-serif",
+      "fillColor": {
+        "rgba": [
+          21,
+          101,
+          192,
+          255
+        ]
+      },
+      "outlineColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          200
+        ]
+      },
+      "outlineWidth": 2,
+      "style": "FILL_AND_OUTLINE",
+      "verticalOrigin": "BOTTOM",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -10
+        ]
+      },
+      "disableDepthTestDistance": 5000000
+    },
+    "point": {
+      "color": {
+        "rgba": [
+          21,
+          101,
+          192,
+          255
+        ]
+      },
+      "pixelSize": 8,
+      "outlineColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "outlineWidth": 2
+    }
+  },
+  {
+    "id": "landmark_01",
+    "name": "京王八王子駅",
+    "position": {
+      "cartographicDegrees": [
+        139.3430194,
+        35.6579228,
+        0
+      ]
+    },
+    "label": {
+      "text": "京王八王子駅",
+      "font": "14pt sans-serif",
+      "fillColor": {
+        "rgba": [
+          21,
+          101,
+          192,
+          255
+        ]
+      },
+      "outlineColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          200
+        ]
+      },
+      "outlineWidth": 2,
+      "style": "FILL_AND_OUTLINE",
+      "verticalOrigin": "BOTTOM",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -10
+        ]
+      },
+      "disableDepthTestDistance": 5000000
+    },
+    "point": {
+      "color": {
+        "rgba": [
+          21,
+          101,
+          192,
+          255
+        ]
+      },
+      "pixelSize": 8,
+      "outlineColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "outlineWidth": 2
+    }
+  },
+  {
+    "id": "landmark_02",
+    "name": "西八王子駅",
+    "position": {
+      "cartographicDegrees": [
+        139.3124161,
+        35.6565227,
+        0
+      ]
+    },
+    "label": {
+      "text": "西八王子駅",
+      "font": "14pt sans-serif",
+      "fillColor": {
+        "rgba": [
+          21,
+          101,
+          192,
+          255
+        ]
+      },
+      "outlineColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          200
+        ]
+      },
+      "outlineWidth": 2,
+      "style": "FILL_AND_OUTLINE",
+      "verticalOrigin": "BOTTOM",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -10
+        ]
+      },
+      "disableDepthTestDistance": 5000000
+    },
+    "point": {
+      "color": {
+        "rgba": [
+          21,
+          101,
+          192,
+          255
+        ]
+      },
+      "pixelSize": 8,
+      "outlineColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "outlineWidth": 2
+    }
+  },
+  {
+    "id": "landmark_03",
+    "name": "高尾駅",
+    "position": {
+      "cartographicDegrees": [
+        139.2816337,
+        35.64166,
+        0
+      ]
+    },
+    "label": {
+      "text": "高尾駅",
+      "font": "14pt sans-serif",
+      "fillColor": {
+        "rgba": [
+          21,
+          101,
+          192,
+          255
+        ]
+      },
+      "outlineColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          200
+        ]
+      },
+      "outlineWidth": 2,
+      "style": "FILL_AND_OUTLINE",
+      "verticalOrigin": "BOTTOM",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -10
+        ]
+      },
+      "disableDepthTestDistance": 5000000
+    },
+    "point": {
+      "color": {
+        "rgba": [
+          21,
+          101,
+          192,
+          255
+        ]
+      },
+      "pixelSize": 8,
+      "outlineColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "outlineWidth": 2
+    }
+  },
+  {
+    "id": "landmark_04",
+    "name": "北八王子駅",
+    "position": {
+      "cartographicDegrees": [
+        139.3634231,
+        35.6693559,
+        0
+      ]
+    },
+    "label": {
+      "text": "北八王子駅",
+      "font": "14pt sans-serif",
+      "fillColor": {
+        "rgba": [
+          21,
+          101,
+          192,
+          255
+        ]
+      },
+      "outlineColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          200
+        ]
+      },
+      "outlineWidth": 2,
+      "style": "FILL_AND_OUTLINE",
+      "verticalOrigin": "BOTTOM",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -10
+        ]
+      },
+      "disableDepthTestDistance": 5000000
+    },
+    "point": {
+      "color": {
+        "rgba": [
+          21,
+          101,
+          192,
+          255
+        ]
+      },
+      "pixelSize": 8,
+      "outlineColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "outlineWidth": 2
+    }
+  },
+  {
+    "id": "landmark_05",
+    "name": "八王子みなみ野駅",
+    "position": {
+      "cartographicDegrees": [
+        139.3309341,
+        35.6312559,
+        0
+      ]
+    },
+    "label": {
+      "text": "八王子みなみ野駅",
+      "font": "14pt sans-serif",
+      "fillColor": {
+        "rgba": [
+          21,
+          101,
+          192,
+          255
+        ]
+      },
+      "outlineColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          200
+        ]
+      },
+      "outlineWidth": 2,
+      "style": "FILL_AND_OUTLINE",
+      "verticalOrigin": "BOTTOM",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -10
+        ]
+      },
+      "disableDepthTestDistance": 5000000
+    },
+    "point": {
+      "color": {
+        "rgba": [
+          21,
+          101,
+          192,
+          255
+        ]
+      },
+      "pixelSize": 8,
+      "outlineColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "outlineWidth": 2
+    }
+  },
+  {
+    "id": "landmark_06",
+    "name": "めじろ台駅",
+    "position": {
+      "cartographicDegrees": [
+        139.30772,
+        35.6434031,
+        0
+      ]
+    },
+    "label": {
+      "text": "めじろ台駅",
+      "font": "14pt sans-serif",
+      "fillColor": {
+        "rgba": [
+          21,
+          101,
+          192,
+          255
+        ]
+      },
+      "outlineColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          200
+        ]
+      },
+      "outlineWidth": 2,
+      "style": "FILL_AND_OUTLINE",
+      "verticalOrigin": "BOTTOM",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -10
+        ]
+      },
+      "disableDepthTestDistance": 5000000
+    },
+    "point": {
+      "color": {
+        "rgba": [
+          21,
+          101,
+          192,
+          255
+        ]
+      },
+      "pixelSize": 8,
+      "outlineColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "outlineWidth": 2
+    }
+  },
+  {
+    "id": "landmark_07",
+    "name": "南大沢駅",
+    "position": {
+      "cartographicDegrees": [
+        139.3799374,
+        35.6141445,
+        0
+      ]
+    },
+    "label": {
+      "text": "南大沢駅",
+      "font": "14pt sans-serif",
+      "fillColor": {
+        "rgba": [
+          21,
+          101,
+          192,
+          255
+        ]
+      },
+      "outlineColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          200
+        ]
+      },
+      "outlineWidth": 2,
+      "style": "FILL_AND_OUTLINE",
+      "verticalOrigin": "BOTTOM",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -10
+        ]
+      },
+      "disableDepthTestDistance": 5000000
+    },
+    "point": {
+      "color": {
+        "rgba": [
+          21,
+          101,
+          192,
+          255
+        ]
+      },
+      "pixelSize": 8,
+      "outlineColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "outlineWidth": 2
+    }
+  },
+  {
+    "id": "landmark_08",
+    "name": "堀之内駅",
+    "position": {
+      "cartographicDegrees": [
+        139.4003398,
+        35.6244777,
+        0
+      ]
+    },
+    "label": {
+      "text": "堀之内駅",
+      "font": "14pt sans-serif",
+      "fillColor": {
+        "rgba": [
+          21,
+          101,
+          192,
+          255
+        ]
+      },
+      "outlineColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          200
+        ]
+      },
+      "outlineWidth": 2,
+      "style": "FILL_AND_OUTLINE",
+      "verticalOrigin": "BOTTOM",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -10
+        ]
+      },
+      "disableDepthTestDistance": 5000000
+    },
+    "point": {
+      "color": {
+        "rgba": [
+          21,
+          101,
+          192,
+          255
+        ]
+      },
+      "pixelSize": 8,
+      "outlineColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "outlineWidth": 2
+    }
+  },
+  {
+    "id": "landmark_09",
+    "name": "八王子IC",
+    "position": {
+      "cartographicDegrees": [
+        139.3565031,
+        35.6749746,
+        0
+      ]
+    },
+    "label": {
+      "text": "八王子IC",
+      "font": "14pt sans-serif",
+      "fillColor": {
+        "rgba": [
+          230,
+          81,
+          0,
+          255
+        ]
+      },
+      "outlineColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          200
+        ]
+      },
+      "outlineWidth": 2,
+      "style": "FILL_AND_OUTLINE",
+      "verticalOrigin": "BOTTOM",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -10
+        ]
+      },
+      "disableDepthTestDistance": 5000000
+    },
+    "point": {
+      "color": {
+        "rgba": [
+          230,
+          81,
+          0,
+          255
+        ]
+      },
+      "pixelSize": 8,
+      "outlineColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "outlineWidth": 2
+    }
+  },
+  {
+    "id": "landmark_10",
+    "name": "八王子西IC",
+    "position": {
+      "cartographicDegrees": [
+        139.2540159,
+        35.682604,
+        0
+      ]
+    },
+    "label": {
+      "text": "八王子西IC",
+      "font": "14pt sans-serif",
+      "fillColor": {
+        "rgba": [
+          230,
+          81,
+          0,
+          255
+        ]
+      },
+      "outlineColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          200
+        ]
+      },
+      "outlineWidth": 2,
+      "style": "FILL_AND_OUTLINE",
+      "verticalOrigin": "BOTTOM",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -10
+        ]
+      },
+      "disableDepthTestDistance": 5000000
+    },
+    "point": {
+      "color": {
+        "rgba": [
+          230,
+          81,
+          0,
+          255
+        ]
+      },
+      "pixelSize": 8,
+      "outlineColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "outlineWidth": 2
+    }
+  },
+  {
+    "id": "landmark_11",
+    "name": "八王子JCT",
+    "position": {
+      "cartographicDegrees": [
+        139.2557057,
+        35.6388214,
+        0
+      ]
+    },
+    "label": {
+      "text": "八王子JCT",
+      "font": "14pt sans-serif",
+      "fillColor": {
+        "rgba": [
+          230,
+          81,
+          0,
+          255
+        ]
+      },
+      "outlineColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          200
+        ]
+      },
+      "outlineWidth": 2,
+      "style": "FILL_AND_OUTLINE",
+      "verticalOrigin": "BOTTOM",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -10
+        ]
+      },
+      "disableDepthTestDistance": 5000000
+    },
+    "point": {
+      "color": {
+        "rgba": [
+          230,
+          81,
+          0,
+          255
+        ]
+      },
+      "pixelSize": 8,
+      "outlineColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "outlineWidth": 2
+    }
+  },
+  {
+    "id": "landmark_12",
+    "name": "八王子市役所",
+    "position": {
+      "cartographicDegrees": [
+        139.3163261,
+        35.6664129,
+        0
+      ]
+    },
+    "label": {
+      "text": "八王子市役所",
+      "font": "14pt sans-serif",
+      "fillColor": {
+        "rgba": [
+          46,
+          125,
+          50,
+          255
+        ]
+      },
+      "outlineColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          200
+        ]
+      },
+      "outlineWidth": 2,
+      "style": "FILL_AND_OUTLINE",
+      "verticalOrigin": "BOTTOM",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -10
+        ]
+      },
+      "disableDepthTestDistance": 5000000
+    },
+    "point": {
+      "color": {
+        "rgba": [
+          46,
+          125,
+          50,
+          255
+        ]
+      },
+      "pixelSize": 8,
+      "outlineColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "outlineWidth": 2
+    }
+  },
+  {
+    "id": "landmark_13",
+    "name": "たま未来メッセ",
+    "position": {
+      "cartographicDegrees": [
+        139.342528,
+        35.6567549,
+        0
+      ]
+    },
+    "label": {
+      "text": "たま未来メッセ",
+      "font": "14pt sans-serif",
+      "fillColor": {
+        "rgba": [
+          69,
+          90,
+          100,
+          255
+        ]
+      },
+      "outlineColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          200
+        ]
+      },
+      "outlineWidth": 2,
+      "style": "FILL_AND_OUTLINE",
+      "verticalOrigin": "BOTTOM",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -10
+        ]
+      },
+      "disableDepthTestDistance": 5000000
+    },
+    "point": {
+      "color": {
+        "rgba": [
+          69,
+          90,
+          100,
+          255
+        ]
+      },
+      "pixelSize": 8,
+      "outlineColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "outlineWidth": 2
+    }
+  },
+  {
+    "id": "landmark_14",
+    "name": "高尾山",
+    "position": {
+      "cartographicDegrees": [
+        139.2436878,
+        35.6252267,
+        0
+      ]
+    },
+    "label": {
+      "text": "高尾山",
+      "font": "14pt sans-serif",
+      "fillColor": {
+        "rgba": [
+          69,
+          90,
+          100,
+          255
+        ]
+      },
+      "outlineColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          200
+        ]
+      },
+      "outlineWidth": 2,
+      "style": "FILL_AND_OUTLINE",
+      "verticalOrigin": "BOTTOM",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -10
+        ]
+      },
+      "disableDepthTestDistance": 5000000
+    },
+    "point": {
+      "color": {
+        "rgba": [
+          69,
+          90,
+          100,
+          255
+        ]
+      },
+      "pixelSize": 8,
+      "outlineColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "outlineWidth": 2
+    }
+  },
+  {
+    "id": "landmark_15",
+    "name": "富士森公園",
+    "position": {
+      "cartographicDegrees": [
+        139.3235075,
+        35.65173,
+        0
+      ]
+    },
+    "label": {
+      "text": "富士森公園",
+      "font": "14pt sans-serif",
+      "fillColor": {
+        "rgba": [
+          69,
+          90,
+          100,
+          255
+        ]
+      },
+      "outlineColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          200
+        ]
+      },
+      "outlineWidth": 2,
+      "style": "FILL_AND_OUTLINE",
+      "verticalOrigin": "BOTTOM",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -10
+        ]
+      },
+      "disableDepthTestDistance": 5000000
+    },
+    "point": {
+      "color": {
+        "rgba": [
+          69,
+          90,
+          100,
+          255
+        ]
+      },
+      "pixelSize": 8,
+      "outlineColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "outlineWidth": 2
+    }
+  }
+]

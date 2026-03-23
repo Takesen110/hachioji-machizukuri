@@ -1,0 +1,28 @@
+# 大容量ファイル（PNGフルサイズ）
+images/*.png
+pdf/
+*.shp
+*.dbf
+*.shx
+*.prj
+*.cpg
+*.zip
+
+# サムネイル・maps・projectsはgitに含める
+!images/thumb/
+!images/maps/
+!images/projects/
+
+# スクリプト・一時ファイル
+scripts/
+*.tmp
+*.bak
+*.pyc
+__pycache__/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# skill
+*.skill

@@ -1,0 +1,281 @@
+{
+  "type": "FeatureCollection",
+  "properties": {
+    "name": "八王子市 基盤情報",
+    "description": "八王子市の主要ランドマーク（駅・IC・公共施設等）"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.3394669,
+          35.655389
+        ]
+      },
+      "properties": {
+        "name": "JR八王子駅",
+        "type": "station",
+        "marker-symbol": "rail",
+        "marker-color": "#1565C0",
+        "marker-size": "large"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.3430194,
+          35.6579228
+        ]
+      },
+      "properties": {
+        "name": "京王八王子駅",
+        "type": "station",
+        "marker-symbol": "rail",
+        "marker-color": "#1565C0",
+        "marker-size": "large"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.3124161,
+          35.6565227
+        ]
+      },
+      "properties": {
+        "name": "西八王子駅",
+        "type": "station",
+        "marker-symbol": "rail",
+        "marker-color": "#1565C0",
+        "marker-size": "large"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.2816337,
+          35.64166
+        ]
+      },
+      "properties": {
+        "name": "高尾駅",
+        "type": "station",
+        "marker-symbol": "rail",
+        "marker-color": "#1565C0",
+        "marker-size": "large"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.3634231,
+          35.6693559
+        ]
+      },
+      "properties": {
+        "name": "北八王子駅",
+        "type": "station",
+        "marker-symbol": "rail",
+        "marker-color": "#1565C0",
+        "marker-size": "large"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.3309341,
+          35.6312559
+        ]
+      },
+      "properties": {
+        "name": "八王子みなみ野駅",
+        "type": "station",
+        "marker-symbol": "rail",
+        "marker-color": "#1565C0",
+        "marker-size": "large"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.30772,
+          35.6434031
+        ]
+      },
+      "properties": {
+        "name": "めじろ台駅",
+        "type": "station",
+        "marker-symbol": "rail",
+        "marker-color": "#1565C0",
+        "marker-size": "large"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.3799374,
+          35.6141445
+        ]
+      },
+      "properties": {
+        "name": "南大沢駅",
+        "type": "station",
+        "marker-symbol": "rail",
+        "marker-color": "#1565C0",
+        "marker-size": "large"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.4003398,
+          35.6244777
+        ]
+      },
+      "properties": {
+        "name": "堀之内駅",
+        "type": "station",
+        "marker-symbol": "rail",
+        "marker-color": "#1565C0",
+        "marker-size": "large"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.3565031,
+          35.6749746
+        ]
+      },
+      "properties": {
+        "name": "八王子IC",
+        "type": "ic",
+        "marker-symbol": "car",
+        "marker-color": "#E65100",
+        "marker-size": "large"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.2540159,
+          35.682604
+        ]
+      },
+      "properties": {
+        "name": "八王子西IC",
+        "type": "ic",
+        "marker-symbol": "car",
+        "marker-color": "#E65100",
+        "marker-size": "large"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.2557057,
+          35.6388214
+        ]
+      },
+      "properties": {
+        "name": "八王子JCT",
+        "type": "ic",
+        "marker-symbol": "car",
+        "marker-color": "#E65100",
+        "marker-size": "large"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.3163261,
+          35.6664129
+        ]
+      },
+      "properties": {
+        "name": "八王子市役所",
+        "type": "government",
+        "marker-symbol": "town-hall",
+        "marker-color": "#2E7D32",
+        "marker-size": "large"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.342528,
+          35.6567549
+        ]
+      },
+      "properties": {
+        "name": "たま未来メッセ",
+        "type": "landmark",
+        "marker-symbol": "circle",
+        "marker-color": "#455A64",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.2436878,
+          35.6252267
+        ]
+      },
+      "properties": {
+        "name": "高尾山",
+        "type": "park",
+        "marker-symbol": "park",
+        "marker-color": "#33691E",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.3235075,
+          35.65173
+        ]
+      },
+      "properties": {
+        "name": "富士森公園",
+        "type": "park",
+        "marker-symbol": "park",
+        "marker-color": "#33691E",
+        "marker-size": "medium"
+      }
+    }
+  ]
+}
